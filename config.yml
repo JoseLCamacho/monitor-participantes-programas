@@ -1,0 +1,31 @@
+# ==============================================================================
+# Configuración del monitor de participantes
+# Edita este archivo para usar tus propias bases; el código no se toca.
+# ==============================================================================
+
+# Origen de los archivos: "local" (carpeta del equipo) o "drive" (Google Drive)
+origen: local
+carpeta_local: data/ejemplo
+
+# Una entrada por base de datos. 'archivo' es el nombre exacto del Excel
+# (en la carpeta local o en Drive); 'programa' es la etiqueta que saldrá en los reportes.
+fuentes:
+  - archivo: programa_emprendimiento.xlsx
+    programa: Emprendimiento
+  - archivo: programa_formacion_digital.xlsx
+    programa: Formación digital
+  - archivo: programa_liderazgo.xlsx
+    programa: Liderazgo comunitario
+
+# Nombres de las columnas en tus bases
+columnas:
+  id: Identificacion
+  nombre: Nombre
+
+# Reglas de detección
+deteccion:
+  max_distancia: 2      # diferencias máximas entre dos cédulas para sospechar error de digitación
+  largo_minimo_id: 5    # cédulas más cortas se consideran inválidas
+
+# Carpeta donde se guardan los archivos para revisión y los reportes
+salida: output
