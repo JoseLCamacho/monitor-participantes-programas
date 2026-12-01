@@ -1,0 +1,12 @@
+# Salidas y archivos de revisión (pueden contener datos personales)
+output/
+
+# Nunca subir bases reales: solo se permiten los ejemplos ficticios
+data/*
+!data/ejemplo/
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+~$*.xlsx
